@@ -96,7 +96,7 @@ pre{background:#0d1b33;color:#d7e6ff;padding:10px;border-radius:8px;overflow:aut
 const CFG={token:'ALISHLAH26',pin:'1234',dur:5400,kkm:70,lock:60,maxV:5}; /* lock = detik layar terkunci tiap pelanggaran; maxV = batas pelanggaran sebelum ujian dihentikan & dikirim otomatis */
 /* ===== PENGATURAN WEBHOOK GOOGLE SHEETS =====
  Isi URL Web App Google Apps Script di bawah ini (atau lewat Panel Guru). */
-let WEBHOOK_URL='https://script.google.com/macros/s/AKfycbxM_HvUg5T8o4j1OT9QXFZvEqVjpFyKl4n4SaQxE97naBjQcI422bBFpOttJwg-g7sy/exec';
+let WEBHOOK_URL='https://script.google.com/macros/s/AKfycbwwTMxfOxUfgnY-s_5gX0gbex25lpgJceaLbZ9Yn4qxXNH5SGxnyDvRKHek1nQrAXsu/exec';
 const CODEGS=`function doPost(e){
   var s=SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Nilai')||SpreadsheetApp.getActiveSpreadsheet().insertSheet('Nilai');
   var d=JSON.parse(e.postData.contents);
